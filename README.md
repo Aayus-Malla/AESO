@@ -1,5 +1,5 @@
-On the about section, you can find the link of our website which is a PERFUME website.
-<- https://aeso-ten.vercel.app -> This link can be find on the About section. 
+This is a PERFUME website.
+https://aeso-ten.vercel.app 
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
 
