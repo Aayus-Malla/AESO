@@ -1,8 +1,13 @@
+'use client'
+
 import Link from 'next/link';
+import {motion} from 'motion/react';
 
 export default function Header({ activePage }) { 
     return (
-        <div className="site-navbar">
+        <motion.div
+        initial={{ opacity: 0, y: -100 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1.2, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }} 
+        className="site-navbar">
             <div className="container">
                 <nav className="navbar navbar-expand-lg bg-body-tertiary mt-5">
                     <div className="container-fluid">
@@ -29,6 +34,6 @@ export default function Header({ activePage }) {
                     </div>
                 </nav>
             </div>
-        </div>
+        </motion.div>
     );
 }

@@ -1,38 +1,50 @@
 import Header from '../components/Header';
-import OptimizedImage from '../components/OptimizedImage';
+import SkeletonImage from '../components/SkeletonImage';
 import Link from 'next/link';
+import {motion} from 'motion/react';
 
-export default function Collections() {
+export default function collections() {
   return (
     <>
         <Header activePage="collections" />
       
-        <div className="m container mt-4">
+        <motion.div
+        initial={{ opacity: 0, x: -150 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 1.2, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }} 
+        className="m container mt-4">
             <div className="row">
                 <div className="col-md-12">
                     <div className="a">
                         <div id="carouselExampleDark" className="mingo carousel carousel-dark slide" data-bs-ride="carousel" data-bs-interval="3000">
                             <div className="carousel-inner">
                             <div className="min carousel-item active" data-bs-interval="3000" style={{position: 'relative'}}>
-                                <OptimizedImage src="/02.jpeg" className="d-block w-100" alt="AESO Perfume 1" width={1200} height={400} priority />
+                                <SkeletonImage src="/02.webp" className="" alt="AESO Perfume 1" fill
+                                sizes="(max-width: 1400px) 100vw, 1296px"
+                                style={{ objectFit: 'cover' }}
+                                priority />
                                 <div class="pintu">
                                     <button>Coming Soon</button>
                                 </div>
                             </div>
                             <div className="min carousel-item" data-bs-interval="3000" style={{position: 'relative'}}>
-                                <OptimizedImage src="/03.jpeg" className="d-block w-100" alt="AESO Perfume 2" width={1200} height={400} />
+                                <SkeletonImage src="/03.webp" className="" alt="AESO Perfume 2" fill
+                                sizes="(max-width: 1400px) 100vw, 1296px"
+                                style={{ objectFit: 'cover' }} />
                                 <div class="aintu">
                                     <button>Coming Soon</button>
                                 </div>
                             </div>
                             <div className="min carousel-item" data-bs-interval="3000" style={{position: 'relative'}}>
-                                <OptimizedImage src="/04.jpeg" className="d-block w-100" alt="AESO Perfume 3" width={1200} height={400} />
+                                <SkeletonImage src="/04.webp" className="" alt="AESO Perfume 3" fill
+                                sizes="(max-width: 1400px) 100vw, 1296px"
+                                style={{ objectFit: 'cover' }} />
                                 <div class="bintu">
                                     <button>Coming Soon</button>
                                 </div>
                             </div>
                             <div className="min carousel-item" data-bs-interval="3000" style={{position: 'relative'}}>
-                                <OptimizedImage src="/05.jpeg" className="d-block w-100" alt="AESO Perfume 4" width={1200} height={400} />
+                                <SkeletonImage src="/05.webp" className="" alt="AESO Perfume 4" fill
+                                sizes="(max-width: 1400px) 100vw, 1296px"
+                                style={{ objectFit: 'cover' }} />
                                 <div class="cintu">
                                     <button>Coming Soon</button>
                                 </div>
@@ -42,9 +54,11 @@ export default function Collections() {
                     </div>
                 </div>
             </div>
-        </div>    
+        </motion.div>    
 
-        <div className="m1 container mt-5 mb-0">
+        <motion.div
+        initial={{ opacity: 0, x: 150 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 1.2, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }} 
+        className="m1 container mt-5 mb-0">
             <div className="row">
                 <div className="col-md-12">
                     <div className="b">
@@ -53,14 +67,14 @@ export default function Collections() {
                     </div>
                 </div>
             </div>
-        </div>     
+        </motion.div>     
 
         <div className="love2 container mt-0 mb-5">
             <div className="row">
                 <div className="col-md-4">
                     <div className="box1 mt-5 rounded-top">
                         <div className="box2">
-                        <OptimizedImage src="/aeso1.jpeg" className="rounded-top" alt="di Gioia perfume" width={400} height={300} />
+                        <SkeletonImage src="/aeso1.webp" className="rounded-top" alt="di Gioia perfume" width={400} height={300} />
                         </div>
 
                         <div className="box4">
@@ -88,7 +102,7 @@ export default function Collections() {
                 <div className="col-md-4">
                     <div className="box1 mt-5 rounded-top">
                         <div className="box2">
-                        <OptimizedImage src="/aeso4.jpeg" className="rounded-top" alt="di Gioia perfume" width={400} height={300} />
+                        <SkeletonImage src="/aeso4.webp" className="rounded-top" alt="di Gioia perfume" width={400} height={300} />
                         </div>
 
                         <div className="box4">
@@ -116,7 +130,7 @@ export default function Collections() {
                 <div className="col-md-4">
                     <div className="box1 mt-5 rounded-top">
                         <div className="box2">
-                        <OptimizedImage src="/aeso2.jpeg" className="rounded-top" alt="di Gioia perfume" width={400} height={300} />
+                        <SkeletonImage src="/aeso2.webp" className="rounded-top" alt="di Gioia perfume" width={400} height={300} />
                         </div>
 
                         <div className="box4">
@@ -144,7 +158,7 @@ export default function Collections() {
                 <div className="col-md-4">
                     <div className="box1 mt-5 rounded-top">
                         <div className="box2">
-                        <OptimizedImage src="/p3.jpg" className="rounded-top" alt="di Gioia perfume" width={400} height={300} />
+                        <SkeletonImage src="/p3.webp" className="rounded-top" alt="di Gioia perfume" width={400} height={300} />
                         </div>
 
                         <div className="box4">
@@ -172,7 +186,7 @@ export default function Collections() {
                 <div className="col-md-4">
                     <div className="box1 mt-5 rounded-top">
                         <div className="box2">
-                        <OptimizedImage src="/aeso3.jpeg" className="rounded-top" alt="di Gioia perfume" width={400} height={300} />
+                        <SkeletonImage src="/aeso3.webp" className="rounded-top" alt="di Gioia perfume" width={400} height={300} />
                         </div>
 
                         <div className="box4">
@@ -200,7 +214,8 @@ export default function Collections() {
                 <div className="col-md-4">
                     <div className="box1 mt-5 rounded-top">
                         <div className="box2">
-                        <OptimizedImage src="/e10.jpg" className="rounded-top" alt="di Gioia perfume" width={400} height={300} />
+                        <SkeletonImage src="/e10.webp" className="rounded-top" alt="di Gioia perfume" fill
+                        sizes="(max-width: 768px) 100vw, 33vw"/>
                         </div>
 
                         <div className="box4">
@@ -228,7 +243,7 @@ export default function Collections() {
                 <div className="col-md-4">
                     <div className="box1 mt-5 rounded-top">
                         <div className="box2">
-                        <OptimizedImage src="/p2.jpg" className="rounded-top" alt="di Gioia perfume" width={400} height={300} />
+                        <SkeletonImage src="/p2.webp" className="rounded-top" alt="di Gioia perfume" width={400} height={300} />
                         </div>
 
                         <div className="box4">
@@ -256,7 +271,7 @@ export default function Collections() {
                 <div className="col-md-4">
                     <div className="box1 mt-5 rounded-top">
                         <div className="box2">
-                        <OptimizedImage src="/p0.jpg" className="rounded-top" alt="di Gioia perfume" width={400} height={300} />
+                        <SkeletonImage src="/p0.webp" className="rounded-top" alt="di Gioia perfume" width={400} height={300} />
                         </div>
 
                         <div className="box4">
@@ -284,7 +299,7 @@ export default function Collections() {
                  <div className="col-md-4">
                     <div className="box1 mt-5 rounded-top">
                         <div className="box2">
-                        <OptimizedImage src="/p4.jpg" className="rounded-top" alt="di Gioia perfume" width={400} height={300} />
+                        <SkeletonImage src="/p4.webp" className="rounded-top" alt="di Gioia perfume" width={400} height={300} />
                         </div>
 
                         <div className="box4">
@@ -311,7 +326,9 @@ export default function Collections() {
             </div>
         </div> 
 
-        <div className="love5 container mt-5 mb-1">
+        <motion.div 
+        initial={{ opacity: 0, y: 130 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1.2, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }}
+        className="love5 container mt-5 mb-1">
             <div className="footer">
                 <div className="row">
                     <div className="col-md-3">
@@ -319,8 +336,8 @@ export default function Collections() {
                             <div className="help mb-3 fs-5" style={{color: '#C11C84'}}>Our Essence</div>
                             <p className="mb-2" style={{opacity: '60%', fontFamily: 'Montserrat, sans-serif'}}>Crafting memories through scent. We source the finest ingredients to bring you timeless elegance in every bottle.</p>
                             <div className="for-flex mt-4">
-                            <OptimizedImage src="/logo/facebook-2020-1-1.svg" alt="insta logo" width={25} height={25} />
-                            <OptimizedImage src="/logo/instagram-2016-5 (1).svg" alt="facebook logo" width={25} height={25} />
+                            <SkeletonImage src="/logo/facebook-2020-1-1.svg" alt="insta logo" width={25} height={25} />
+                            <SkeletonImage src="/logo/instagram-2016-5 (1).svg" alt="facebook logo" width={25} height={25} />
                             </div>
                         </div>
                     </div>
@@ -355,7 +372,7 @@ export default function Collections() {
                     </div>
                 </div>
             </div>
-        </div>
+        </motion.div>
     </>
   );
 }

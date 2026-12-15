@@ -1,8 +1,9 @@
 import Header from '../components/Header';
-import OptimizedImage from '../components/OptimizedImage';
+import OptimizedImage from '../components/SkeletonImage';
 import Swal from 'sweetalert2';
+import {motion} from 'motion/react';
 
-export default function ContactUs() {
+export default function contactus() {
 
   const handleBuyClick = (e) => {
     // 1. Prevent the page from reloading
@@ -29,19 +30,27 @@ export default function ContactUs() {
     <>
       <Header activePage="contactus" />
 
-      <div className='uy container mt-4'>
+      <motion.div
+      initial={{ opacity: 0, y: 130 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1.2, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }} 
+      className='uy container mt-4'>
         <div className='row'>
           <div className='col-md-12'>
             <div className='uy1'>
               <div className='uy2'>
-                <div className='uy3 mt-2'>Contact<span> AESO</span></div>
-                <p className='mt-2'>We'd love to hear from you.</p>
+                <motion.div 
+                initial={{ opacity: 0, x: -130 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 1.2, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }}
+                className='uy3 mt-2'>Contact<span> AESO</span></motion.div>
+                <motion.p
+                initial={{ opacity: 0, x: 130 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 1.2, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }} 
+                className='mt-2'>We'd love to hear from you.</motion.p>
               </div>
               <hr style={{color: 'white'}}/>
 
               <div className='row'>
                 <div className='col-md-6'>
-                  <div className='uy4 p-5'>
+                  <motion.div 
+                  initial={{ opacity: 0, x: -130 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 1.2, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }}
+                  className='uy4 p-5'>
                     <div className='uy5'>GET IN TOUCH</div>
                     <div className='uy8 mt-4'>E-mail: mallame1@gmail.com</div>
                     <div className='uy8 mt-2'>Phone no: 9864044767</div>
@@ -51,11 +60,13 @@ export default function ContactUs() {
                     <img src='logo/facebook-2020-1-1.svg' alt=''/>
                     <img src='logo/instagram-2016-5 (1).svg' alt=''/>
                     </div>
-                  </div>
+                  </motion.div>
                 </div>
 
                 <div className='col-md-6'>
-                  <div className='yu'>
+                  <motion.div
+                  initial={{ opacity: 0, x: 130 }} whileInView={{ opacity: 1, x: 0 }} transition={{ duration: 1.2, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }} 
+                  className='yu'>
                     <form className='yu p-5'  onSubmit={handleBuyClick}>
                       <div className='mess mb-4'>SEND A MESSAGE</div>
 
@@ -78,24 +89,28 @@ export default function ContactUs() {
                       <button type="submit" className="mt-4 p-2">Submit</button>
                       </div>
                     </form>
-                  </div>
+                  </motion.div>
                 </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
+      </motion.div>
 
-      <div className="hj container">
+      <motion.div
+      initial={{ opacity: 0, y: 130 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1.2, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }} 
+      className="hj container">
         <div className='row'>
           <div className='col-md-12'>
             <div className='hj1'>
               <iframe className='mt-5' src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1003.3392195983637!2d85.33013885721057!3d27.689920535407932!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2snp!4v1787050763004!5m2!1sen!2snp" width="100%" height="350" style={{border: '0', borderRadius: '5px', boxShadow: '0 0 5px #F0E4E3'}} allowfullscreen="" loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe>            </div>
           </div>
         </div>
-      </div>
+      </motion.div>
 
-      <div className="love5 container mt-5 mb-1">
+      <motion.div 
+      initial={{ opacity: 0, y: 130 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1.2, ease: 'easeOut' }} viewport={{ once: false, amount: 0.1 }}
+      className="love5 container mt-5 mb-1">
           <div className="footer">
               <div className="row">
                   <div className="col-md-3">
@@ -139,7 +154,7 @@ export default function ContactUs() {
                   </div>
               </div>
           </div>
-      </div>
+      </motion.div>
     </>
   );
 }

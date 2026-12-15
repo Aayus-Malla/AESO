@@ -122,62 +122,58 @@ body{
 }
 
 .perfume {
+    position: relative; 
     width: 100%;
+    height: 448px;
     overflow: hidden;
     box-shadow: 3px 3px rgba(255, 255, 255, 0.1);
     border-radius: 20px;
 }
 
 .perfume img {
-    width: 100%;
-    height: 448px;
     object-fit: cover;
-    display: block;
     border-radius: 10px;
 }
 
 .perfume1 {
+    position: relative;
     width: 100%;
+    height: 200px;
     overflow: hidden;
     box-shadow: 3px 3px rgba(255, 255, 255, 0.1);
     border-radius: 20px;
 }
 
 .perfume1 img {
-    width: 100%;
-    height: 200px;
     object-fit: cover;
-    display: block;
     border-radius: 10px;
 }
 
 .perfume2 {
+    position: relative;
     width: 100%;
+    height: 200px;
     overflow: hidden;
     box-shadow: 3px 3px rgba(255, 255, 255, 0.1);
     border-radius: 20px;
 }
 
 .perfume2 img {
-    width: 100%;
-    height: 200px;
     object-fit: cover;
-    display: block;
     border-radius: 10px;
 }
 
 .perfume3 {
+    position: relative;
     width: 100%;
+    height: 448px;
     overflow: hidden;
     box-shadow: 3px 3px rgba(255, 255, 255, 0.1);
     border-radius: 20px;
 }
 
 .perfume3 img {
-    width: 100%;
-    height: 448px;
     object-fit: cover;
-    display: block;
     border-radius: 10px;
 }
 
@@ -222,10 +218,22 @@ body{
     font-size: 1.7rem !important;
 }
 
+.carousel-img-wrap {
+    position: relative;
+    width: 100%;
+    height: 400px; /* adjust to match your carousel image height */
+    overflow: hidden;
+}
+
+.carousel-img-wrap img {
+    object-fit: cover;
+}
+
 .mimi {
     border-radius: 10px;       
     overflow: hidden;           
     height: 338px; 
+    position: relative;
 }
 
 .mimi img {
@@ -253,17 +261,18 @@ h1{
 
 /* love2 container parts */
 .box2 img{
-    width: 100%;
-    height: 300px;
-    transition: all linear 300ms; 
+    transition: all linear 300ms !important; 
     object-fit: cover;
 }
 
 .box2:hover img{
-    transform: scale(1.25);
+    transform: scale(1.25) !important;
 }
 
 .box2{
+    position: relative;
+    width: 100%;
+    height: 300px; /* adjust to match your card image height */
     overflow: hidden;
 }
 
@@ -486,8 +495,11 @@ h4{
     object-fit: cover;
 }
 
-.min .row{
-    min-height: 500px;
+.min{
+    position: relative;
+    width: 100%;
+    height: 450px; /* adjust to the height you want */
+    overflow: hidden;
 }
 
 .pintu button {
@@ -874,19 +886,22 @@ textarea {
 /* [products].js     n container parts  */
 .n-me img{
     width: 100%;
-    height: 300px;
+    height: 100%;
     object-fit: cover;
-    transition: all linear 300ms; 
+    transition: transform 0.5s ease-in-out !important;
 }
 
 .n-me img:hover{
-    transform: scale(1.25);
+    transform: scale(1.25) !important;
 }
 
 .n-me{
     overflow: hidden;
     box-shadow: 0 0 5px rgb(232, 230, 230, 0.6);
     border-radius: 10px;
+    position: relative;
+    width: 100%;
+    height: 303px;
 }
 
 .n-me2{
@@ -924,4 +939,28 @@ textarea {
     font-size: 1.2rem;
     margin-left: 5%;
     opacity: 70%;
+}
+
+.image-skeleton {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: inherit;
+    background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.06) 25%,
+        rgba(255, 255, 255, 0.16) 50%,
+        rgba(255, 255, 255, 0.06) 75%
+    );
+    background-size: 200% 100%;
+    animation: skeleton-shimmer 1.5s infinite linear;
+}
+
+@keyframes skeleton-shimmer {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
 }
