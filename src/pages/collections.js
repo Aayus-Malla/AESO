@@ -21,33 +21,33 @@ export default function collections() {
                                 sizes="(max-width: 1400px) 100vw, 1296px"
                                 style={{ objectFit: 'cover' }}
                                 priority />
-                                <div class="pintu">
+                                {/* <div class="pintu">
                                     <button>Coming Soon</button>
-                                </div>
+                                </div> */}
                             </div>
                             <div className="min carousel-item" data-bs-interval="3000" style={{position: 'relative'}}>
                                 <SkeletonImage src="/03.webp" className="" alt="AESO Perfume 2" fill
                                 sizes="(max-width: 1400px) 100vw, 1296px"
                                 style={{ objectFit: 'cover' }} />
-                                <div class="aintu">
+                                {/* <div class="aintu">
                                     <button>Coming Soon</button>
-                                </div>
+                                </div> */}
                             </div>
                             <div className="min carousel-item" data-bs-interval="3000" style={{position: 'relative'}}>
                                 <SkeletonImage src="/04.webp" className="" alt="AESO Perfume 3" fill
                                 sizes="(max-width: 1400px) 100vw, 1296px"
                                 style={{ objectFit: 'cover' }} />
-                                <div class="bintu">
+                                {/* <div class="bintu">
                                     <button>Coming Soon</button>
-                                </div>
+                                </div> */}
                             </div>
                             <div className="min carousel-item" data-bs-interval="3000" style={{position: 'relative'}}>
                                 <SkeletonImage src="/05.webp" className="" alt="AESO Perfume 4" fill
                                 sizes="(max-width: 1400px) 100vw, 1296px"
                                 style={{ objectFit: 'cover' }} />
-                                <div class="cintu">
+                                {/* <div class="cintu">
                                     <button>Coming Soon</button>
-                                </div>
+                                </div> */}
                             </div>
                             </div>
                         </div>
